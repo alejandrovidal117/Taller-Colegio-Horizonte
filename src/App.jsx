@@ -1,0 +1,32 @@
+import { Routes, Route } from "react-router-dom";
+import Header from "./components/Header.jsx";
+import Navbar from "./components/Navbar.jsx";
+import Footer from "./components/Footer.jsx";
+import Inicio from "./pages/Inicio.jsx";
+import Nosotros from "./pages/Nosotros.jsx";
+import Programas from "./pages/Programas.jsx";
+import Admisiones from "./pages/Admisiones.jsx";
+import Contacto from "./pages/Contacto.jsx";
+import "./App.css";
+
+function App() {
+  return (
+    <>
+      <Header />
+      <Navbar />
+      <main className="main">
+        <Routes>
+          <Route path="/" element={<Inicio />} />
+          <Route path="/nosotros" element={<Nosotros />} />
+          <Route path="/programas" element={<Programas />} />
+          <Route path="/admisiones" element={<Admisiones />} />
+          <Route path="/contacto" element={<Contacto />} />
+          <Route path="*" element={<Inicio />} />
+        </Routes>
+      </main>
+      <Footer />
+    </>
+  );
+}
+
+export default App;
