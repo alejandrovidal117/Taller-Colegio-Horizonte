@@ -1,0 +1,25 @@
+.navbar {
+  background: #258fc5;
+}
+.navbar-inner {
+  width: min(1120px, 94%);
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  font-size: .94rem;
+  font-weight: 600;
+}
+.nav-link:hover, .nav-link.active {
+  background: #173d70;
+  color: #ffd34d;
+}
+@media (max-width: 520px) {
+  .navbar-inner { justify-content: stretch; }
+  .nav-link { flex: 1 1 33%; text-align: center; padding: 12px 8px; }
+}
