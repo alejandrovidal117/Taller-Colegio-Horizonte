@@ -1,0 +1,5 @@
+.main {
+  width: min(1120px, 94%);
+  margin: 24px auto 42px;
+  min-height: 58vh;
+}
