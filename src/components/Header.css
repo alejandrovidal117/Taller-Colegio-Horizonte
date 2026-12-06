@@ -1,0 +1,25 @@
+.header {
+  background: #173d70;
+  color: white;
+}
+.header-inner {
+  width: min(1120px, 94%);
+  min-height: 88px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header-logo {
+  width: 54px;
+  height: 54px;
+}
+.header h1 {
+  font-size: 1.35rem;
+  margin: 0 0 5px;
+}
+.header p {
+  margin: 0;
+  color: #d9e8f7;
+  font-size: .86rem;
+}
